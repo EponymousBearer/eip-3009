@@ -21,6 +21,19 @@ Key design points:
 
 - 📘 Full theory notes and a line-by-line code walkthrough (Roman Urdu): [NOTES.md](NOTES.md)
 
+
+<!-- sepolia-deployment:start -->
+
+## Sepolia Testnet Deployment (verified on Etherscan)
+
+Deployed with Foundry (`forge script ... --broadcast --verify`) by `0xE4A1B4F4b145eaaE81AAf90211e35A60c1A1d7D4`. Chain ID 11155111.
+
+| Script | Contract | Address (verified source) | Tx |
+|---|---|---|---|
+| `DeployEIP3009Token.s.sol` | EIP3009Token | [`0x4e7c1813b1371bf5c4005a029182dec5d96b7cd4`](https://sepolia.etherscan.io/address/0x4e7c1813b1371bf5c4005a029182dec5d96b7cd4#code) | [`0x2b6103e3…`](https://sepolia.etherscan.io/tx/0x2b6103e3dfc1402b3f43f2fcd2f26fc3c43b832c21ba33138b44ab7f3ce1d707) |
+
+<!-- sepolia-deployment:end -->
+
 ---
 
 ## 1. Project structure
